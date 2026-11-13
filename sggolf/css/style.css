@@ -163,6 +163,7 @@ table tbody td.membership-td .membership{position:absolute;top:50%;left:20px;z-i
 .main-wrap .sub-link li.app a:before{background:#fff url(../images/snb-app.png) no-repeat center center;background-size:auto 50px;}
 .main-wrap .sub-link li.manager a:before{background:#fff url(../images/snb-manager.png) no-repeat center center;background-size:auto 50px;}
 .main-wrap .sub-link li.shopping a:before{background:#fff url(../images/snb-shopping.png) no-repeat center center;background-size:auto 50px;}
+.main-wrap .sub-link li.j-mamber a:before{background:#fff url(../images/snb-jmamber.png) no-repeat center center;background-size:auto 50px;}
 
 .main-wrap .sect{}
 .main-wrap .sect .sect-tit{text-align:center;font-size:40px;font-weight:500;color:#000;}
