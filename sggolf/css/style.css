@@ -163,7 +163,7 @@ table tbody td.membership-td .membership{position:absolute;top:50%;left:20px;z-i
 .main-wrap .sub-link li.app a:before{background:#fff url(../images/snb-app.png) no-repeat center center;background-size:auto 50px;}
 .main-wrap .sub-link li.manager a:before{background:#fff url(../images/snb-manager.png) no-repeat center center;background-size:auto 50px;}
 .main-wrap .sub-link li.shopping a:before{background:#fff url(../images/snb-shopping.png) no-repeat center center;background-size:auto 50px;}
-.main-wrap .sub-link li.j-mamber a:before{background:#fff url(../images/snb-jmamber.png) no-repeat center center;background-size:auto 50px;}
+.main-wrap .sub-link li.j-member a:before{background:#fff url(../images/snb-jmember.png) no-repeat center center;background-size:auto 50px;}
 
 .main-wrap .sect{}
 .main-wrap .sect .sect-tit{text-align:center;font-size:40px;font-weight:500;color:#000;}
@@ -382,6 +382,9 @@ table tbody td.membership-td .membership{position:absolute;top:50%;left:20px;z-i
 .comp-list ul li .tag i.tag1{background: url(../images/ico-tag-premium.png) no-repeat left center;}
 .comp-list ul li .tag i.tag2{background: url(../images/ico-tag-field.png) no-repeat left center;}
 /* 20231122 추가수정 - e */
+/* 20261113 추가수정 - s */
+.comp-list ul li .tag i.tag3{top:-11px;width:88px;height:43px;margin-left:30px;background: url(../images/ico-tag-timeattack.png) no-repeat left center;}
+/* 20261113 추가수정 - e */
 .comp-list ul li .tag-posr{position:absolute;top:0;right:0;z-index:1;padding:10px;text-align:right;font-size:17px;line-height:1em;color:#9d9d9d;}
 .comp-list ul li .tit{display:inline-block;min-width:205px;padding:0 20px;border-radius:25px;vertical-align:top;font-size:21px;line-height:43px;color:#fff;background-color:#272937;}
 .comp-list ul li .info{margin-top:30px;}
