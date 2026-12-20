@@ -2517,3 +2517,39 @@ table tbody td.membership-td .membership{position:absolute;top:50%;left:20px;z-i
 .mw-wrap.battlex .tbl-wrap table tbody th,
 .mw-wrap.battlex .tbl-wrap table tbody td{padding: 8px 6px;border-color: #d7dbde;}
 /* 20250716 배틀X 추가 - e */
+
+
+/*-------------------------------------------------------------------------
+11 스크린 전용
+-------------------------------------------------------------------------*/
+
+/* 20261220 스크린 스타일 추가 - s */
+.screen-wrap{background-color:#eaeaea;}
+.screen-wrap .inner{max-width:100%;padding:60px;}
+.screen-wrap .rank-top3{display:flex;width:100%;}
+.screen-wrap .rank-top3 > li{flex: 1;}
+.screen-wrap .rank-top3 > li ~ li{padding-left:50px;}
+.screen-wrap .rank-top3 > li .box{position:relative;padding:60px 100px;border-radius:50px;background-color:#fff;box-shadow:0 0 10px rgba(0,0,0,0.1);}
+.screen-wrap .rank-top3 > li .box .tag{position:absolute;top:50%;left:100px;z-index:1;width:116px;height:180px;margin-top:-90px;text-indent:-9999px;font-size:0;background:transparent;}
+.screen-wrap .rank-top3 li.rank01 .box .tag{background:url(../images/screen/screen-rank1.png) no-repeat left center;}
+.screen-wrap .rank-top3 li.rank02 .box .tag{background:url(../images/screen/screen-rank2.png) no-repeat left center;}
+.screen-wrap .rank-top3 li.rank03 .box .tag{background:url(../images/screen/screen-rank3.png) no-repeat left center;}
+.screen-wrap .rank-top3 li .box .nickname{padding-left:176px;font-size:70px;font-weight:700;letter-spacing: -0.1em;}
+.screen-wrap .rank-top3 li .box .score{padding-left:176px;font-size:50px;letter-spacing: -0.1em;color:#666;}
+.screen-wrap .rank-top3 li .box .score{padding-left:176px;font-size:50px;letter-spacing: -0.1em;color:#666;}
+.screen-wrap .tbl-wrap02.rank-tbl{margin-top:60px;}
+.screen-wrap .tbl-wrap02.rank-tbl table{float:left;width:calc(25% - 30px);border-top:6px solid #000;}
+.screen-wrap .tbl-wrap02.rank-tbl table ~ table{margin-left:40px;}
+.screen-wrap .tbl-wrap02.rank-tbl table thead th{height:auto;padding:60px 0;font-size:50px;line-height:1.1;}
+.screen-wrap .tbl-wrap02.rank-tbl table tbody th, 
+.screen-wrap .tbl-wrap02.rank-tbl table tbody td{height:180px;padding:30px;font-size:50px;line-height:1.1;}
+.screen-wrap .paging-wrap{text-align:center;font-size:0;}
+.screen-wrap .paging-wrap a{width:60px;height:60px;border:none;line-height:60px;}
+.screen-wrap .paging-wrap a ~ a{margin-left:10px;}
+.screen-wrap .paging-wrap a.btn-page-prev{background:url(../images/screen/ico-page-prev.png) no-repeat center center;background-size:contain;}
+.screen-wrap .paging-wrap a.btn-page-next{background:url(../images/screen/ico-page-next.png) no-repeat center center;background-size:contain;}
+.screen-wrap .p-num{display:inline-block;padding:0 24px;}
+.screen-wrap .p-num .current,
+.screen-wrap .p-num i,
+.screen-wrap .p-num .total{font-size:50px;font-weight:500;line-height:60px;color:#888;}
+.screen-wrap .p-num i{padding:0 30px;}
